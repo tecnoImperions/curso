@@ -1,33 +1,71 @@
 import { Tabs } from 'expo-router';
-import React from 'react';
+import { Text } from 'react-native';
 
-import { HapticTab } from '@/components/haptic-tab';
-import { IconSymbol } from '@/components/ui/icon-symbol';
-import { Colors } from '@/constants/theme';
-import { useColorScheme } from '@/hooks/use-color-scheme';
+function TabIcon({ label, icon }: { label: string; icon: string }) {
+  return <Text style={{ fontSize: 18 }}>{icon}</Text>;
+}
 
 export default function TabLayout() {
-  const colorScheme = useColorScheme();
-
   return (
     <Tabs
       screenOptions={{
-        tabBarActiveTintColor: Colors[colorScheme ?? 'light'].tint,
         headerShown: false,
-        tabBarButton: HapticTab,
-      }}>
+        tabBarStyle: {
+          backgroundColor: '#FFFFFF',
+          borderTopWidth: 1,
+          borderTopColor: '#E2E8F0',
+          height: 62,
+          paddingBottom: 8,
+          paddingTop: 6,
+          elevation: 12,
+          shadowColor: '#000',
+          shadowOpacity: 0.1,
+          shadowRadius: 10,
+          shadowOffset: { width: 0, height: -4 },
+        },
+        tabBarActiveTintColor: '#B71C1C',
+        tabBarInactiveTintColor: '#B0BEC5',
+        tabBarLabelStyle: {
+          fontSize: 9,
+          fontWeight: '700',
+          marginTop: 2,
+        },
+      }}
+    >
       <Tabs.Screen
         name="index"
         options={{
-          title: 'Home',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
+          title: 'Inicio',
+          tabBarIcon: ({ color }) => (
+            <Text style={{ fontSize: 18 }}>🏠</Text>
+          ),
         }}
       />
       <Tabs.Screen
-        name="explore"
+        name="explorar"
         options={{
-          title: 'Explore',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+          title: 'Explorar',
+          tabBarIcon: ({ color }) => (
+            <Text style={{ fontSize: 18 }}>🔍</Text>
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="game"
+        options={{
+          title: 'Game',
+          tabBarIcon: ({ color }) => (
+            <Text style={{ fontSize: 18 }}>🎮</Text>
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="estadistica"
+        options={{
+          title: 'Estadística',
+          tabBarIcon: ({ color }) => (
+            <Text style={{ fontSize: 18 }}>📊</Text>
+          ),
         }}
       />
     </Tabs>

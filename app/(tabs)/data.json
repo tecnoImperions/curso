@@ -1,0 +1,122 @@
+{
+  "usuario": {
+    "nombre": "Juan Revollo",
+    "avatar": "🧑‍✈️",
+    "nivel": 45,
+    "xpTotales": 1200,
+    "eficiencia": 85
+  },
+  "recursosPopulares": [
+    {
+      "id": "r1",
+      "titulo": "Manual de Sincronía v4",
+      "tipo": "PDF",
+      "tamaño": "12 MB",
+      "actualizacion": "Actualizado ayer",
+      "icono": "📄",
+      "color": "#EF5350"
+    },
+    {
+      "id": "r2",
+      "titulo": "Configuración de Terminales",
+      "tipo": "Video",
+      "tamaño": "15 min",
+      "actualizacion": "Tutorial",
+      "icono": "🎬",
+      "color": "#42A5F5"
+    },
+    {
+      "id": "r3",
+      "titulo": "Protocolo de Vuelo Nocturno",
+      "tipo": "PDF",
+      "tamaño": "8 MB",
+      "actualizacion": "Actualizado hace 3 días",
+      "icono": "🌙",
+      "color": "#7E57C2"
+    },
+    {
+      "id": "r4",
+      "titulo": "Sistemas de Navegación GPS",
+      "tipo": "Video",
+      "tamaño": "22 min",
+      "actualizacion": "Tutorial Avanzado",
+      "icono": "🛰️",
+      "color": "#26A69A"
+    },
+    {
+      "id": "r5",
+      "titulo": "Checklist Pre-Vuelo",
+      "tipo": "PDF",
+      "tamaño": "2 MB",
+      "actualizacion": "Actualizado hoy",
+      "icono": "✅",
+      "color": "#66BB6A"
+    }
+  ],
+  "categorias": [
+    { "id": "c1", "label": "Tutoriales", "color": "#EF5350" },
+    { "id": "c2", "label": "Hardware",   "color": "#455A64" },
+    { "id": "c3", "label": "Software",   "color": "#455A64" },
+    { "id": "c4", "label": "Hangares",   "color": "#455A64" }
+  ],
+  "misiones": [
+    {
+      "id": "m1",
+      "titulo": "Misión Aurora",
+      "descripcion": "Sincronía en zona norte",
+      "dificultad": "EASY",
+      "xp": 500,
+      "completada": true,
+      "poder": 70,
+      "ganancia": 850
+    },
+    {
+      "id": "m2",
+      "titulo": "Misión Nebula",
+      "descripcion": "Ruta de alta altitud",
+      "dificultad": "MEDIUM",
+      "xp": 900,
+      "completada": true,
+      "poder": 85,
+      "ganancia": 1200
+    },
+    {
+      "id": "m3",
+      "titulo": "Misión Fénix",
+      "descripcion": "Operación nocturna",
+      "dificultad": "HARD",
+      "xp": 1500,
+      "completada": false,
+      "poder": 52,
+      "ganancia": 1187
+    },
+    {
+      "id": "m4",
+      "titulo": "Misión Eclipse",
+      "descripcion": "Zona de tormenta",
+      "dificultad": "HARD",
+      "xp": 2000,
+      "completada": false,
+      "poder": 40,
+      "ganancia": 2000
+    },
+    {
+      "id": "m5",
+      "titulo": "Misión Solsticio",
+      "descripcion": "Patrulla costera",
+      "dificultad": "EASY",
+      "xp": 400,
+      "completada": true,
+      "poder": 90,
+      "ganancia": 600
+    }
+  ],
+  "estadisticas": [
+    { "id": "e1", "label": "Misiones Completadas", "valor": "23",  "icono": "🎯", "color": "#EF5350" },
+    { "id": "e2", "label": "XP Totales",           "valor": "1.2k","icono": "⚡", "color": "#FFA726" },
+    { "id": "e3", "label": "Eficiencia",           "valor": "85%", "icono": "📈", "color": "#26A69A" },
+    { "id": "e4", "label": "Nivel Actual",         "valor": "45",  "icono": "🏆", "color": "#7E57C2" },
+    { "id": "e5", "label": "Horas Voladas",        "valor": "312", "icono": "🕐", "color": "#42A5F5" },
+    { "id": "e6", "label": "Ranking Global",       "valor": "#12", "icono": "🌍", "color": "#66BB6A" }
+  ]
+}
